@@ -10,3 +10,5 @@ Cuando la columna se utiliza en casi todas las condiciones de búsqueda
 2. Cuando la columna es pequeña 
 3. Cuando los valores de la columna raramente cambian
 4. Cuando la mayoría de las consultas en la columna devolverán grandes conjuntos de resultados.
+
+![image](https://user-images.githubusercontent.com/20383126/165472885-8b11b023-dc10-483d-aa3a-567c3483c5ae.png)
